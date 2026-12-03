@@ -53,7 +53,7 @@ AI Opportunity Scanner is a lead generation web app for Liberators AI. Users sub
 ## Integrations
 
 ### Firecrawl (Website Scraping)
-- Endpoint: `https://api.firecrawl.dev/v1/scrape`
+- Endpoint: `https://api.firecrawl.dev/v2/scrape`
 - Extracts: Markdown content, emails, phone numbers
 - Validates: Email format, filters fake/placeholder emails
 
